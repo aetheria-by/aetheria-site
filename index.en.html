@@ -147,13 +147,13 @@
       .hero{ position:relative; z-index:5; padding:150px 0 36px; }
       .glass-badge{
         width:76px; height:76px; border-radius:50%; margin-bottom:30px;
-        background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.28);
+        background:transparent; border:none;
         backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
         display:grid; place-items:center;
         box-shadow:inset 0 1px 10px rgba(255,255,255,.22), 0 16px 34px rgba(0,0,0,.6);
       }
       .glass-badge .disc{
-        width:44px; height:44px; border-radius:50%; background:#000;
+        width:76px; height:76px; border-radius:50%; background:#000;
         background-image:url('horizonte.jpg'); background-size:cover; background-position:center; box-shadow:0 0 18px rgba(255,80,60,.5);
       }
       .hero h1{
@@ -751,7 +751,7 @@
 
         <div class="dl-card fade-item">
           <div class="dic" aria-hidden="true">
-            <img src="horizonte.jpg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:22%">
+            <img src="horizonte.jpg" alt="" style="width:56px;height:56px;object-fit:contain;padding:8px;border-radius:22%">
           </div>
           <div>
             <h3>Aetheria 13.8.125</h3>
@@ -763,7 +763,7 @@
 
         <div class="dl-card fade-item">
           <div class="dic" aria-hidden="true">
-            <img src="horizonte.jpg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:22%">
+            <img src="horizonte.jpg" alt="" style="width:56px;height:56px;object-fit:contain;padding:8px;border-radius:22%">
           </div>
           <div>
             <h3>Earlier versions</h3>
